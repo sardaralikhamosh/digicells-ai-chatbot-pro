@@ -1,0 +1,51 @@
+#digicells-chat-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    font-family: 'YourThemeFont', sans-serif; /* Inherit from body */
+}
+
+#digicells-chat-popup {
+    width: 320px;
+    max-height: 450px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Match your brand colors */
+#digicells-chat-header {
+    background: #your-primary-color; /* e.g., #ff6f00 */
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+}
+
+#digicells-chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+    background: #f9f9f9;
+    max-height: 300px;
+}
+
+.bot-msg {
+    background: #e1f5fe;
+    padding: 8px 12px;
+    border-radius: 12px 12px 12px 0;
+    margin: 5px 0;
+    max-width: 80%;
+}
+
+.user-msg {
+    background: #your-secondary-color;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 12px 12px 0 12px;
+    margin: 5px 0 5px auto;
+    max-width: 80%;
+}
